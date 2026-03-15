@@ -27,7 +27,7 @@
                     <div class="blog-right-single-area">
                         <div class="space24"></div>
                         <p>
-                            At Buy Home Security, we are committed to protecting your privacy. This Privacy Policy outlines
+                            At Home Secure Zone, we are committed to protecting your privacy. This Privacy Policy outlines
                             how we collect,
                             use, and safeguard your personal information when you interact with our products, services, and
                             website.

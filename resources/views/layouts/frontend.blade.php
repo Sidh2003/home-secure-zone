@@ -8,6 +8,7 @@
 
     <!--=====FAB ICON=======-->
     <link rel="shortcut icon" href="/frontend/assets/img/logo/fav-logo3.png" type="image/x-icon">
+    <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large">
     <!--===== CSS LINK =======-->
     <link rel="stylesheet" href="/frontend/assets/css/plugins/bootstrap.min.css">
     <link rel="stylesheet" href="/frontend/assets/css/plugins/aos.css">
@@ -23,6 +24,7 @@
     <!--=====  JS SCRIPT LINK =======-->
     <script src="/frontend/assets/js/plugins/jquery-3-6-0.min.js"></script>
     <script src="/frontend/assets/js/plugins/waypoints.js"></script>
+    <link rel="canonical" href="{{ url()->current() }}">
 </head>
 
 <body class="homepage3-body">
@@ -87,7 +89,8 @@
                     <div class="col-lg-12">
                         <div class="header-elements">
                             <div class="site-logo">
-                                <a href="/"><img src="/frontend/assets/img/logo/logo3.png" alt=""></a>
+                                <a href="/"><img src="/frontend/my-img/logo.png" alt=""
+                                        style="height: 62px; width: 149px;"></a>
                             </div>
                             <div class="main-menu">
                                 <ul>
@@ -117,7 +120,8 @@
             <div class="col-12">
                 <div class="mobile-header-elements">
                     <div class="mobile-logo">
-                        <a href="/"><img src="/frontend/assets/img/logo/logo3.png" alt=""></a>
+                        <a href="/"><img src="/frontend/my-img/logo.png" alt=""
+                                style="height: 60px; width: 140px;"></a>
                     </div>
                     <div class="mobile-nav-icon dots-menu">
                         <i class="fa-solid fa-bars-staggered"></i>
@@ -130,7 +134,7 @@
     <div class="mobile-sidebar mobile-sidebar3">
         <div class="logosicon-area">
             <div class="logos">
-                <img src="/frontend/assets/img/logo/logo3.png" alt="">
+                <img src="/frontend/my-img/logo.png" alt="" style="height: 60px; width: 140px;">
             </div>
             <div class="menu-close">
                 <i class="fa-solid fa-xmark"></i>
@@ -171,9 +175,11 @@
             <div class="row">
                 <div class="col-lg-8 col-md-6">
                     <div class="logo-content">
-                        <img src="/frontend/assets/img/logo/logo4.png" alt="">
-                        <p>Our goal is to demystify the process, address your concerns, and empower you with the
-                            knowledge to embark.</p>
+                        <img src="/frontend/my-img/logo.png" alt="" style="height: 60px; width: 140px;">
+                        <p><b>Home Security Zone</b> is dedicated to providing reliable and advanced security solutions
+                            designed to protect homes, businesses, and valuable assets. Our mission is to deliver
+                            high-quality safety systems that give you peace of mind and complete control over your
+                            property.</p>
                     </div>
 
                 </div>
